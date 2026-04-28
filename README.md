@@ -41,8 +41,7 @@ common/types          — shared DDD base types (AggregateRoot, ValueObject, Dom
 
 ```bash
 cd ../myservice          # (or your --output path)
-./scripts/infra.sh       # DynamoDB Local + Ollama via Docker
-./scripts/backend.sh     # Quarkus dev mode (hot reload)
+./scripts/dev-local-dynamodb.sh     # DynamoDB Local + Ollama via Docker + Quarkus dev mode (hot reload)
 ```
 
 ## Local dev requirements
